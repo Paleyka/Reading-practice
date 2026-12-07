@@ -7,4 +7,5 @@ Catalog([
   "mont-saint-michel",
   "catacombs",
   "c2-boredom",
+  "b1-lights-out",
 ]);
