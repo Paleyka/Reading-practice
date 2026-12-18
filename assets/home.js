@@ -3,30 +3,54 @@
 const { C, SECTIONS, esc, clay, star, torn, clipPoly, nav, footer, card, loadAll } = PW;
 
 const heroArt = () => {
-  const cloud = (x, y, s, id) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M10 70C-6 70-6 40 16 40C14 14 50 6 62 26C72 0 120 4 120 36C146 32 152 70 128 70Z" fill="url(#cr)" stroke="#dcd9e8" stroke-width="2"/><path d="M66 70V30" stroke="#c9c6dc" stroke-width="2"/></g>`;
-  const gem = (x, y, s, c1, c2) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0L30 -34L60 0L30 40Z" fill="${c1}"/><path d="M30 -34L60 0L30 40Z" fill="${c2}"/><path d="M0 0H60" stroke="rgba(0,0,0,.15)" stroke-width="2"/></g>`;
-  let drops = "";
-  [[110, 470], [170, 520], [300, 500], [350, 450], [250, 560]].forEach(([x, y]) => drops += `<path d="M${x} ${y}c-9 14-12 22-12 28a12 12 0 0 0 24 0c0-6-3-14-12-28z" fill="${C.pink}"/>`);
+  /* A wall of hand-painted paper sheets, pinned edge to edge, with one handwritten note. */
+  const { rnd } = PW;
+  const pal = [C.red, C.orange, C.green, C.blue, C.mustard, C.pink, C.brown, C.ink, "#2D6BE0", "#8FB4E3", "#B9C94A", "#2E8C7A", "#B79BD0", "#A9D8E6", "#F6E27A", "#E2672B", "#E84F8C", "#1E3F8A"];
+  let i = 0, sheets = "";
+  const sheet = (x, y, w, h, kind) => {
+    const r = n => rnd(++i * 7.31 + n);
+    const col = pal[Math.floor(r(1) * pal.length)];
+    const rot = (r(2) - .5) * 5, f = 1 + Math.floor(r(3) * 3), vert = r(4) > .5;
+    const m = r(5) > .45 ? 4 + r(6) * 6 : 0;            /* white paper margin, like a painted sheet */
+    const tex = kind === "dots" ? `<rect x="${x + m}" y="${y + m}" width="${w - 2 * m}" height="${h - 2 * m}" fill="url(#dots)"/>`
+      : r(7) > .78 ? `<rect x="${x + m}" y="${y + m}" width="${w - 2 * m}" height="${h - 2 * m}" fill="url(#cray${vert ? 2 : 1})" filter="url(#wob)"/>` : "";
+    return `<g transform="rotate(${rot.toFixed(1)} ${x + w / 2} ${y + h / 2})" filter="url(#sh)">
+     ${m ? `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#FBF9F3"/>` : ""}
+     <rect x="${x + m}" y="${y + m}" width="${w - 2 * m}" height="${h - 2 * m}" fill="${kind === "dots" ? C.pink : col}" filter="url(#paint${f})"/>${tex}</g>`;
+  };
+  const cols = 5, rows = 7, cw = 440 / cols, rh = 600 / rows;
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    const k = r * cols + c, j = n => rnd(k * 3.7 + n);
+    const w = cw * (.95 + j(1) * .75), h = rh * (.95 + j(2) * .7);
+    const x = c * cw - 14 + (j(3) - .5) * 26, y = r * rh - 12 + (j(4) - .5) * 22;
+    sheets += sheet(x, y, w, h, "");
+  }
+  /* a few loose sheets on top for depth */
+  [[300, 70, 100, 80, ""], [20, 330, 90, 120, ""], [250, 420, 120, 90, ""], [330, 500, 90, 100, "dots"], [110, 520, 80, 70, ""]].forEach(([x, y, w, h, k]) => sheets += sheet(x, y, w, h, k));
   return `<svg class="poster-art" viewBox="0 0 440 600" aria-hidden="true">
-  <defs><pattern id="cr" width="6" height="10" patternUnits="userSpaceOnUse"><rect width="6" height="10" fill="#eeedf6"/><rect width="2" height="10" fill="#d6d3e6"/></pattern>
-  <filter id="pg"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .18 0"/></filter></defs>
-  <rect x="10" y="10" width="420" height="580" fill="${C.blue}" transform="rotate(1.5 220 300)"/>
-  <rect x="10" y="10" width="420" height="580" fill="#000" filter="url(#pg)" transform="rotate(1.5 220 300)"/>
-  ${cloud(40, 60, 1, 1)}${cloud(250, 40, .9, 2)}${cloud(150, 150, .7, 3)}
-  <g stroke="#262521" stroke-width="3" fill="none" stroke-linecap="round"><path d="M338 104v30M338 134l-10 22M338 134l10 20M338 112l-12 -10M338 112l12 -10"/></g><circle cx="338" cy="96" r="7" fill="#262521"/>
-  ${gem(36, 300, 1, C.orange, "#c96d14")}${gem(352, 380, .9, "#9bbf5a", "#7a9d40")}
-  <path d="M70 300C40 250 120 230 190 250C260 270 330 220 380 260C420 292 380 360 320 360C250 360 230 400 160 390C90 380 100 340 70 300Z" fill="${C.pink}"/>
-  <path d="M70 300C40 250 120 230 190 250C260 270 330 220 380 260" fill="none" stroke="#d86e66" stroke-width="5"/>
-  <g transform="translate(110 240) rotate(-4)">
-   <path d="M0 10L105 26L210 10V120L105 136L0 120Z" fill="#fff"/>
-   <path d="M6 14L105 30V130L6 116Z" fill="#fbfaf4"/><path d="M204 14L105 30V130L204 116Z" fill="#f2efe6"/>
-   ${[0, 1, 2, 3, 4].map(i => `<path d="M20 ${44 + i * 15}H90M120 ${44 + i * 15}H${190 - (i % 2) * 20}" stroke="#a7a294" stroke-width="3.5" stroke-linecap="round"/>`).join("")}
+  <defs>
+   ${[1, 2, 3].map(n => `<filter id="paint${n}" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="${n * 5}" result="e"/>
+    <feDisplacementMap in="SourceGraphic" in2="e" scale="5" result="p"/>
+    <feTurbulence type="fractalNoise" baseFrequency="${[".012 .32", ".3 .015", ".02 .2"][n - 1]}" numOctaves="2" seed="${n * 11}" result="s"/>
+    <feColorMatrix in="s" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 ${n === 3 ? "0 0" : "-.9 .42"}" result="sa"/>
+    <feComposite in="sa" in2="p" operator="in" result="st"/>
+    <feMerge><feMergeNode in="p"/><feMergeNode in="st"/></feMerge></filter>`).join("")}
+   <filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.6" flood-color="#000" flood-opacity=".22"/></filter>
+   ${[1, 2].map(n => `<pattern id="cray${n}" width="60" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(${n === 1 ? -14 : 76})"><path d="M0 3C10 1 20 6 30 3S50 1 60 4" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="1.3"/><path d="M0 7C14 8 24 5 38 7S52 8 60 6" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="1"/></pattern>`).join("")}
+   <filter id="wob"><feTurbulence type="fractalNoise" baseFrequency=".08" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4"/></filter>
+   <pattern id="dots" width="22" height="20" patternUnits="userSpaceOnUse"><ellipse cx="7" cy="6" rx="6" ry="5" fill="#262521"/><ellipse cx="17" cy="15" rx="5" ry="6" fill="#262521"/></pattern>
+   <clipPath id="wall"><rect x="6" y="6" width="428" height="588"/></clipPath>
+  </defs>
+  <rect x="6" y="6" width="428" height="588" fill="#E9E4D8"/>
+  <g clip-path="url(#wall)">${sheets}
+   <g transform="rotate(-1.2 220 210)" filter="url(#sh)">
+    <rect x="132" y="150" width="176" height="126" fill="#FBF9F3"/>
+    <text font-family="Caveat" font-weight="700" font-size="31" fill="#262521" letter-spacing="1.5">
+     <tspan x="148" y="190">ONE TEXT</tspan><tspan x="148" y="222">AT A TIME.</tspan></text>
+    <text x="290" y="264" text-anchor="end" font-family="Caveat" font-weight="700" font-size="17" fill="#262521">P&amp;W</text>
+   </g>
   </g>
-  <g transform="translate(262 342)" stroke="#2a5a3a" stroke-width="3"><path d="M0 0V64M18 0V64"/>${[8, 22, 36, 50].map(y => `<path d="M0 ${y}H18"/>`).join("")}</g>
-  <g stroke="#262521" stroke-width="3" fill="none" stroke-linecap="round"><path d="M290 448l-14 22M290 448l14 18M290 430v18M290 436l-16 -6M290 436l14 -14"/></g><circle cx="290" cy="422" r="7" fill="#262521"/>
-  ${drops}
-  ${star(380, 520, 18, C.mustard, 12)}${star(70, 140, 12, "#fff", -10)}
-  <text x="220" y="572" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="30" fill="#F3F0E7">one text at a time</text>
   </svg>`;
 };
 
