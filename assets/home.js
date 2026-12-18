@@ -1,6 +1,6 @@
 /* Главная страница */
 {
-const { C, SECTIONS, esc, clay, star, torn, clipPoly, nav, footer, card, loadAll } = PW;
+const { C, SECTIONS, esc, clay, ransom, star, torn, clipPoly, nav, footer, card, loadAll } = PW;
 
 const heroArt = () => {
   /* A wall of hand-painted paper sheets, pinned edge to edge, with one handwritten note. */
@@ -102,7 +102,7 @@ document.getElementById("app").innerHTML = `${nav("home")}
  <section class="hero wrap">
   <div class="hero-grid">
    <div>
-    <h1>${clay(["PAPER", "& WORDS"], { size: 150, seed: 21, colors: [C.red, C.orange, C.green, C.blue, C.mustard, C.pink, C.brown], label: "Paper & Words" })}</h1>
+    <h1>${ransom(["PAPER", "& WORDS"], { size: 150, seed: 21, mix: true, label: "Paper & Words" })}</h1>
     <p class="note">a reading club for curious English learners</p>
     <p class="sub">Explore stories, discover new ideas, and improve your English — one text at a time.</p>
     <div class="cta"><a class="btn" href="library.html">Open the library</a><a class="btn ghost" href="#levels">Find your level</a></div>

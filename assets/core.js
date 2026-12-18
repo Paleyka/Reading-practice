@@ -113,6 +113,52 @@ window.PW = (() => {
     return `<svg class="clay${o.anim === false ? "" : " anim"}" viewBox="0 0 ${(maxW + S * .12).toFixed(0)} ${H.toFixed(0)}" role="img" aria-label="${esc(o.label || lines.join(" "))}"><defs>${clayFilter(k, S)}</defs><g filter="url(#cf${k})" font-family="Fredoka, 'Arial Rounded MT Bold', sans-serif" font-weight="700">${g}</g></svg>`;
   }
 
+  /* ---------- ransom-note lettering: every letter cut from a different scrap of paper ---------- */
+  // lines: ["PAPER", "& WORDS"]; o: {size, seed, mix (lowercase some letters), anim, label}
+  const RFONTS = [
+    { f: "'Abril Fatface', serif", w: 400, k: .78 }, { f: "Anton, sans-serif", w: 400, k: .56 },
+    { f: "'Archivo Black', sans-serif", w: 400, k: .8 }, { f: "'Playfair Display', serif", w: 900, k: .74, it: 1 },
+    { f: "'Special Elite', monospace", w: 400, k: .72 }, { f: "'Alfa Slab One', serif", w: 400, k: .8 },
+    { f: "Bungee, sans-serif", w: 400, k: .82 }, { f: "'Playfair Display', serif", w: 900, k: .74 }
+  ];
+  const RPAPER = [
+    ["#F4EEDC", "#262521"], ["#262521", "#F4EEDC"], [C.red, "#FFF6E6"], [C.mustard, "#262521"], [C.blue, "#F4EEDC"],
+    [C.pink, "#262521"], ["#FFFFFF", C.red], [C.green, "#F4EEDC"], ["#E9DFC6", C.blue], [C.orange, "#262521"],
+    ["#BFD7EA", "#262521"], ["#FFFFFF", "#262521"], [C.brown, C.mustard], ["#F4EEDC", C.green]
+  ];
+  function ransom(lines, o = {}) {
+    const S = o.size || 120, k = ++uid, seed = o.seed || 7;
+    let y = 0, maxW = 0, g = "", n = 0;
+    lines.forEach(ln => {
+      let x = S * .06;
+      [...ln].forEach((ch0, ci) => {
+        if (ch0 === " ") { x += S * .28; n++; return; }
+        const r = m => rnd(seed * 13.1 + n * 7.7 + m);
+        const ch = o.mix && /[A-Z]/.test(ch0) && ci > 0 && r(1) < .24 ? ch0.toLowerCase() : ch0;
+        const fo = RFONTS[Math.floor(r(2) * RFONTS.length)], [bg, fg] = RPAPER[Math.floor(r(3) * RPAPER.length)];
+        const sz = S * (.82 + r(4) * .3), lw = sz * fo.k * adv(ch) / .7, padX = sz * (.1 + r(5) * .1), padY = sz * (.08 + r(6) * .1);
+        const tw = lw + padX * 2, th = sz * .9 + padY * 2, ty = (r(7) - .5) * S * .12, rot = (r(8) - .5) * 12;
+        const x0 = x, y0 = y + ty, j = m => ((r(m) - .5) * sz * .07).toFixed(1);
+        const pts = [[x0 + +j(9), y0 + +j(10)], [x0 + tw * .5, y0 + +j(11)], [x0 + tw + +j(12), y0 + +j(13)], [x0 + tw + +j(14), y0 + th * .5],
+          [x0 + tw + +j(15), y0 + th + +j(16)], [x0 + tw * .45, y0 + th + +j(17)], [x0 + +j(18), y0 + th + +j(19)], [x0 + +j(20), y0 + th * .55]]
+          .map(p => p.map(v => (+v).toFixed(1)).join(",")).join(" ");
+        const pat = r(21) < .14 ? `<polygon points="${pts}" fill="url(#rd${k})"/>` : r(21) < .24 ? `<polygon points="${pts}" fill="url(#rl${k})"/>` : "";
+        const cx = x0 + tw / 2, cy = y0 + th / 2;
+        g += `<g transform="rotate(${rot.toFixed(1)} ${cx.toFixed(1)} ${cy.toFixed(1)})"><g class="t" style="--i:${n}">
+          <polygon points="${pts}" fill="${bg}" filter="url(#rs${k})"/>${pat}
+          <text x="${cx.toFixed(1)}" y="${(y0 + padY + sz * .76).toFixed(1)}" font-family="${fo.f}" font-weight="${fo.w}"${fo.it ? ' font-style="italic"' : ""} font-size="${sz.toFixed(1)}" fill="${fg}" text-anchor="middle" textLength="${lw.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${esc(ch)}</text></g></g>`;
+        x += tw - sz * .02 + (r(22) - .5) * S * .06; n++;
+      });
+      maxW = Math.max(maxW, x); y += S * 1.18;
+    });
+    const H = y - S * 1.18 + S * 1.3;
+    return `<svg class="clay ransom${o.anim === false ? "" : " anim"}" viewBox="${(-S * .1).toFixed(0)} ${(-S * .15).toFixed(0)} ${(maxW + S * .25).toFixed(0)} ${(H + S * .1).toFixed(0)}" role="img" aria-label="${esc(o.label || lines.join(" "))}"><defs>
+      <filter id="rs${k}" x="-10%" y="-10%" width="125%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="${k}" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -.5 .28" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="gi"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gi"/></feMerge><feDropShadow dx="${(S * .015).toFixed(1)}" dy="${(S * .03).toFixed(1)}" stdDeviation="${(S * .02).toFixed(1)}" flood-color="#2a1d10" flood-opacity=".35"/></filter>
+      <pattern id="rd${k}" width="${(S * .09).toFixed(1)}" height="${(S * .09).toFixed(1)}" patternUnits="userSpaceOnUse"><circle cx="${(S * .045).toFixed(1)}" cy="${(S * .045).toFixed(1)}" r="${(S * .018).toFixed(1)}" fill="#262521" fill-opacity=".22"/></pattern>
+      <pattern id="rl${k}" width="${(S * .1).toFixed(1)}" height="${(S * .1).toFixed(1)}" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="${(S * .035).toFixed(1)}" height="${(S * .1).toFixed(1)}" fill="#fff" fill-opacity=".22"/></pattern>
+    </defs>${g}</svg>`;
+  }
+
   /* ---------- paper bits ---------- */
   const star = (x, y, r, col, rot = 0, cls = "") => {
     let p = ""; for (let i = 0; i < 10; i++) { const a = Math.PI / 5 * i - Math.PI / 2, rr = i % 2 ? r * .45 : r; p += `${i ? "L" : "M"}${(x + Math.cos(a) * rr).toFixed(1)} ${(y + Math.sin(a) * rr).toFixed(1)}`; }
@@ -193,7 +239,7 @@ window.PW = (() => {
   function nav(active) {
     const L = (href, key, txt, extra = "") => `<a href="${href}"${active === key ? ' aria-current="page"' : ""}${extra}>${txt}</a>`;
     return `<header class="nav">
-      <a class="logo" href="index.html" aria-label="Paper & Words, home">${clay(["P&W"], { size: 54, anim: false, seed: 4, colors: [C.red, C.mustard, C.blue] })}<span>Paper &amp; Words</span></a>
+      <a class="logo" href="index.html" aria-label="Paper & Words, home">${ransom(["P&W"], { size: 54, anim: false, seed: 5 })}<span>Paper &amp; Words</span></a>
       <nav class="links" aria-label="Main">${L("index.html", "home", "Home")}${L("library.html", "library", "Reading Library")}${L("index.html#levels", "levels", "Levels")}${L("progress.html", "progress", "My Progress")}${L("library.html#find", "search", "Search", ' class="srch"')}</nav>
     </header>`;
   }
@@ -225,5 +271,5 @@ window.PW = (() => {
   }
   const fmtDate = ts => new Date(ts).toLocaleDateString(undefined, { day: "numeric", month: "short" });
 
-  return { C, SECTIONS, LEVELS, secOf, esc, rnd, hash, get, set, meta, saveMeta, exState, status, loadLesson, loadAll, clay, star, torn, clipPoly, cover, nav, footer, card, levelSticker, fmtDate, strip, TYPE_NAMES };
+  return { C, SECTIONS, LEVELS, secOf, esc, rnd, hash, get, set, meta, saveMeta, exState, status, loadLesson, loadAll, clay, ransom, star, torn, clipPoly, cover, nav, footer, card, levelSticker, fmtDate, strip, TYPE_NAMES };
 })();

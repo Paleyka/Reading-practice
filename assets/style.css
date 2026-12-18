@@ -23,13 +23,13 @@ a{color:var(--link)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* clay */
 .clay{display:block;width:100%;height:auto;overflow:visible}
-.clay.anim text{animation:drop .9s steps(5,end) both;animation-delay:calc(var(--i)*70ms)}
+.clay.anim:not(.ransom) text,.ransom.anim .t{animation:drop .9s steps(5,end) both;animation-delay:calc(var(--i)*70ms)}
 @keyframes drop{from{translate:0 -40px;opacity:0}60%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.clay.anim text{animation:none}*{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){.clay.anim text,.ransom.anim .t{animation:none}*{transition:none!important;animation:none!important}}
 /* nav */
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;max-width:1240px;margin:0 auto;padding:14px clamp(16px,4vw,48px)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.logo .clay{width:92px}
+.logo .clay{width:92px}.logo .ransom{width:84px}
 .logo span{font:700 18px Fredoka,sans-serif}
 .links{display:flex;flex-wrap:wrap;gap:2px 4px}
 .links a{position:relative;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:16px}
