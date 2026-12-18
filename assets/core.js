@@ -114,7 +114,7 @@ window.PW = (() => {
   }
 
   /* ---------- ransom-note lettering: every letter cut from a different scrap of paper ---------- */
-  // lines: ["PAPER", "& WORDS"]; o: {size, seed, mix (lowercase some letters), anim, label}
+  // lines: ["PAPER", "& WORDS"]; o: {size, seed, mix (lowercase some letters), avoid (paper colours to skip), anim, label}
   const RFONTS = [
     { f: "'Abril Fatface', serif", w: 400, k: .78 }, { f: "Anton, sans-serif", w: 400, k: .56 },
     { f: "'Archivo Black', sans-serif", w: 400, k: .8 }, { f: "'Playfair Display', serif", w: 900, k: .74, it: 1 },
@@ -135,7 +135,8 @@ window.PW = (() => {
         if (ch0 === " ") { x += S * .28; n++; return; }
         const r = m => rnd(seed * 13.1 + n * 7.7 + m);
         const ch = o.mix && /[A-Z]/.test(ch0) && ci > 0 && r(1) < .24 ? ch0.toLowerCase() : ch0;
-        const fo = RFONTS[Math.floor(r(2) * RFONTS.length)], [bg, fg] = RPAPER[Math.floor(r(3) * RPAPER.length)];
+        const papers = o.avoid ? RPAPER.filter(([c]) => !o.avoid.includes(c)) : RPAPER;
+        const fo = RFONTS[Math.floor(r(2) * RFONTS.length)], [bg, fg] = papers[Math.floor(r(3) * papers.length)];
         const sz = S * (.82 + r(4) * .3), lw = sz * fo.k * adv(ch) / .7, padX = sz * (.1 + r(5) * .1), padY = sz * (.08 + r(6) * .1);
         const tw = lw + padX * 2, th = sz * .9 + padY * 2, ty = (r(7) - .5) * S * .12, rot = (r(8) - .5) * 12;
         const x0 = x, y0 = y + ty, j = m => ((r(m) - .5) * sz * .07).toFixed(1);
@@ -146,7 +147,7 @@ window.PW = (() => {
         const cx = x0 + tw / 2, cy = y0 + th / 2;
         g += `<g transform="rotate(${rot.toFixed(1)} ${cx.toFixed(1)} ${cy.toFixed(1)})"><g class="t" style="--i:${n}">
           <polygon points="${pts}" fill="${bg}" filter="url(#rs${k})"/>${pat}
-          <text x="${cx.toFixed(1)}" y="${(y0 + padY + sz * .76).toFixed(1)}" font-family="${fo.f}" font-weight="${fo.w}"${fo.it ? ' font-style="italic"' : ""} font-size="${sz.toFixed(1)}" fill="${fg}" text-anchor="middle" textLength="${lw.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${esc(ch)}</text></g></g>`;
+          <text x="${cx.toFixed(1)}" y="${(y0 + padY + sz * (/[gjpqy]/.test(ch) ? .6 : .76)).toFixed(1)}" font-family="${fo.f}" font-weight="${fo.w}"${fo.it ? ' font-style="italic"' : ""} font-size="${sz.toFixed(1)}" fill="${fg}" text-anchor="middle" textLength="${lw.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${esc(ch)}</text></g></g>`;
         x += tw - sz * .02 + (r(22) - .5) * S * .06; n++;
       });
       maxW = Math.max(maxW, x); y += S * 1.18;

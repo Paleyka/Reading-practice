@@ -82,7 +82,7 @@ const posterArt = k => {
 
 const poster = (s, n) => `<a class="poster ${s.key}" href="library.html#${s.key}" style="--pa:${s.key === "thinkers" ? s.a : s.c}">
   <span class="bg" style="clip-path:${clipPoly(PW.hash(s.key))}"></span>
-  ${clay([s.range], { size: 110, seed: PW.hash(s.key) % 50, colors: s.key === "explorers" ? [C.green, C.mustard] : s.key === "curious" ? [C.blue, C.orange, C.pink] : ["#F3F0E7", C.mustard, C.pink], label: s.range })}
+  ${ransom([s.range], { size: 110, seed: PW.hash(s.key) % 50, avoid: [s.a, s.c, s.key === "thinkers" ? s.a : s.c], label: s.range })}
   <h3>${esc(s.name)}</h3>
   <span class="count" data-count="${s.key}">${n == null ? "…" : n + " readings"}</span>
   <p>${esc(s.blurb)}</p>

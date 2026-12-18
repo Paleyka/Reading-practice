@@ -1,6 +1,6 @@
 /* Библиотека: library.html, library.html#explorers | #curious | #thinkers, library.html#find — фокус на поиске */
 {
-const { C, SECTIONS, LEVELS, esc, clay, nav, footer, card, loadAll, status, meta } = PW;
+const { C, SECTIONS, LEVELS, esc, clay, ransom, nav, footer, card, loadAll, status, meta } = PW;
 const app = document.getElementById("app");
 let all = [], f = { q: "", lv: [], topic: "", genre: "", dur: "", grammar: "", vocab: "", status: "" };
 
@@ -10,13 +10,12 @@ function head(sec) {
   const s = SECTIONS[sec];
   const tabs = `<nav class="tabs" aria-label="Sections"><a href="#"${!sec ? ' aria-current="page"' : ""}>All readings</a>${Object.values(SECTIONS).map(x => `<a href="#${x.key}"${sec === x.key ? ' aria-current="page"' : ""}>${x.range} ${esc(x.name.replace("The ", ""))}</a>`).join("")}</nav>`;
   if (!s) return `<section class="lib-head"><div class="wrap">
-    <h1>${clay(["READING", "LIBRARY"], { size: 110, seed: 33, colors: [C.blue, C.orange, C.green, C.red, C.mustard], label: "Reading Library" })}</h1>
+    <h1>${ransom(["READING", "LIBRARY"], { size: 110, seed: 33, mix: true, label: "Reading Library" })}</h1>
     <p class="lead">Every text on the shelf, from short everyday stories to long-form essays. Filter by level, topic, genre or how much time you have.</p>${tabs}</div></section>`;
   const dark = sec === "thinkers";
-  const cols = sec === "explorers" ? [C.green, C.mustard] : sec === "curious" ? ["#fff", C.orange, C.mustard] : ["#F3F0E7", C.mustard, C.pink];
   const bg = sec === "explorers" ? "#E4EEDC" : s.a;
   return `<section class="lib-head sec" style="--sa:${bg};--sink:${sec === "explorers" ? C.ink : "#F3F0E7"}"><div class="wrap">
-    <h1>${clay([s.range], { size: 130, seed: PW.hash(sec) % 40, colors: cols, label: s.range + " " + s.name })}</h1>
+    <h1>${ransom([s.range], { size: 130, seed: PW.hash(sec) % 40, avoid: [bg, s.a], label: s.range + " " + s.name })}</h1>
     <p class="name">${esc(s.name)}</p>
     <p class="lead">${esc(s.blurb)} Texts of ${esc(s.len)}; tasks: ${esc(s.tasks)}.</p>${tabs}</div></section>`;
 }
