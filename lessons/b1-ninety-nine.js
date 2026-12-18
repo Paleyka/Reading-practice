@@ -1,0 +1,90 @@
+Lesson({
+  title: "The Secret Life of .99",
+  level: "B1",
+  topic: "Media & marketing",
+  genre: "Popular science",
+  grammar: "Present perfect vs past simple for reporting research",
+  vocabFocus: "Shopping, prices & the brain",
+  intro: "Why does almost everything cost 9.99 and not 10? Economists have studied this tiny trick with real shops, real catalogues and twenty-two million used cars. The results say a lot about how our brains read numbers.",
+  minutes: 18,
+  cover: { style: "clay", word: "9.99" },
+
+  warmup: [
+    "Look at two prices: 4.99 and 5.00. Which one “feels” cheaper? Why, if the difference is only one cent?",
+    "Think of the last thing you bought. Do you remember the exact price?"
+  ],
+  vocabulary: [
+    { word: "left digit", def: "the first number on the left of a price (in 4.99 it is 4)", tr: "первая (левая) цифра", ex: "Our eyes stop at the left digit." },
+    { word: "catalogue", def: "a book or magazine with pictures and prices of things you can order", tr: "каталог", ex: "a clothing catalogue sent to customers" },
+    { word: "mileage", def: "the number of miles a car has travelled", tr: "пробег", ex: "cars with a mileage of 79,900" },
+    { word: "bargain", def: "something you buy for less than its usual price", tr: "выгодная покупка", ex: "a .99 price says “bargain”" },
+    { word: "shortcut", def: "a quicker way of doing something; in the brain, a quick rule instead of careful thinking", tr: "короткий путь; упрощение", ex: "The brain loves shortcuts." },
+    { word: "luxury", def: "very expensive and of high quality", tr: "роскошь; люксовый", ex: "luxury shops often use round prices" },
+    { word: "trick", def: "something done to make people believe or do something", tr: "уловка, приём", ex: "a small trick that works" }
+  ],
+
+  paragraphs: [
+`Walk into almost any supermarket in the world and you will see the same strange number again and again: 0.99, 1.99, 9.99, 199. Why don’t shops simply write 1, 2, 10 or 200? The difference is only one cent — you can’t even buy a sweet with it. And yet businesses have used this trick for more than a hundred years, and scientists have spent decades trying to understand why it works.`,
+`One popular story says that .99 prices were not invented for customers at all, but for shop owners. In the late nineteenth century, the story goes, shop assistants sometimes put money in their own pockets instead of in the till. If a coat cost exactly one dollar, a customer could give the assistant a dollar note and leave. But if it cost 99 cents, the assistant had to open the till to give change, and the sale was recorded. Historians are not sure that this story is true. Today, however, nobody uses .99 to stop thieves. Shops use it because it changes what we buy.`,
+`The main reason is something psychologists call the <b>left-digit effect</b>. When we read a price, we read from left to right, and our brain pays the most attention to the first number. When we see 2.99, the brain quickly notes “two-something” and moves on. 3.00 is “three-something”. The real difference is one cent, but in our heads it feels much bigger. We are not stupid — we are busy. Every day we see hundreds of prices, and the brain uses quick shortcuts to save energy.`,
+`Researchers have tested this idea many times. In one famous experiment from 2003, two American marketing professors worked with a company that sold women’s clothes by catalogue. They printed different versions of the same catalogue and sent them to different groups of customers. The same dress cost $34 in one version, $39 in another and $44 in a third. You might expect the cheapest version to sell best. It didn’t. The dress sold best at $39 — more than at $34, although it was five dollars more expensive. A price ending in 9 seemed to send a message: “This is a good deal.”`,
+`The effect is not only about small things. In 2012, a team of economists studied more than twenty million sales of used cars in the United States. They looked at the mileage — the number of miles each car had travelled. A car with 79,900 miles and a car with 80,100 miles are almost exactly the same. But the economists found that prices dropped suddenly every time the mileage passed a round number like 10,000, 20,000 or 80,000. Even professional car dealers, who buy and sell cars every day, seemed to look mostly at the first digit.`,
+`So should every shop use .99? Not always. Researchers have found that round prices can work better in some situations. A .99 price says “bargain”, and that is not the message a luxury brand wants to send. That is why an expensive watch costs 3,000 and not 2,999. Some restaurants have even removed the currency sign from their menus: a study at Cornell University suggested that guests spent a little more when the menu said “12” instead of “$12.00”, perhaps because they thought less about money.`,
+`Next time you see 9.99, try a small experiment. Stop for one second and round it up: “ten”. It sounds simple, but that one second is exactly what the price is designed to stop you from taking. Marketing is not always about big, loud advertisements. Sometimes it is just one cent.`
+  ],
+
+  questions: [
+    { after: 1, kind: "Main idea", q: "What question does the article try to answer?",
+      options: ["How much do supermarkets earn every year?", "Why do so many prices end in .99?", "Why are sweets so cheap?", "When were supermarkets invented?"], answer: "B",
+      explain: "“Why don’t shops simply write 1, 2, 10 or 200?… scientists have spent decades trying to understand why it works.”" },
+    { after: 2, kind: "Factual information", q: "According to the popular story, how did .99 prices help shop owners?",
+      options: ["Customers paid more.", "Assistants had to open the till to give change, so the sale was recorded.", "Coats became cheaper to make.", "Customers came back more often."], answer: "B",
+      explain: "With a 99-cent price, “the assistant had to open the till to give change, and the sale was recorded” — so it was harder to steal." },
+    { after: 2, kind: "Inference", q: "How sure is the writer that the story about thieves is true?",
+      options: ["Completely sure", "Not sure — historians don’t know if it is true", "Sure that it is false", "The writer doesn’t mention it"], answer: "B",
+      explain: "“Historians are not sure that this story is true.” The writer reports it as a “popular story”." },
+    { after: 3, kind: "Vocabulary in context", q: "“We are not stupid — we are busy.” What does the writer mean?",
+      options: ["People don’t have time to go shopping.", "The left-digit effect happens because the brain saves energy with quick rules, not because people can’t count.", "Busy people buy more expensive things.", "Shops are too busy to change their prices."], answer: "B",
+      explain: "We see “hundreds of prices” every day, so “the brain uses quick shortcuts to save energy”." },
+    { after: 4, kind: "Factual information", q: "What was surprising about the catalogue experiment?",
+      options: ["The dress sold best at $34.", "Nobody bought the dress.", "The dress sold better at $39 than at the cheaper price of $34.", "The $44 dress sold best."], answer: "C",
+      explain: "“The dress sold best at $39 — more than at $34, although it was five dollars more expensive.”" },
+    { after: 5, kind: "Inference", q: "Why is the car study important for the argument?",
+      options: ["It shows that cars are expensive.", "It shows the left-digit effect works even with big purchases and professional buyers.", "It shows that dealers are dishonest.", "It shows that people prefer new cars."], answer: "B",
+      explain: "“The effect is not only about small things… Even professional car dealers… seemed to look mostly at the first digit.”" },
+
+    { type: "tfng", kind: "True / False / Not given", section: "Check your understanding", q: "Are these sentences true, false or not given?",
+      items: [
+        ["Shops have used .99 prices for more than a century.", "T"],
+        ["The catalogue experiment was done in Britain.", "F"],
+        ["Car prices fell suddenly when the mileage passed round numbers.", "T"],
+        ["Luxury brands usually prefer .99 prices.", "F"],
+        ["The Cornell study was done in a fast-food restaurant.", "NG"],
+        ["Children are more affected by .99 prices than adults.", "NG"]
+      ],
+      explain: "“More than a hundred years.” The professors were <i>American</i>. Prices “dropped suddenly every time the mileage passed a round number”. Luxury brands use round prices (“3,000 and not 2,999”). The type of restaurant and children are not mentioned." },
+    { type: "multi", pick: 2, points: 2, kind: "Multiple answer", section: "Check your understanding",
+      q: "According to paragraph 6, when can round prices work better? Choose <b>TWO</b>.",
+      options: ["when a brand wants to look expensive and high-quality", "when a shop sells food", "when a restaurant wants guests to think less about money", "when a product is on sale", "when customers are in a hurry"], answer: ["A", "C"],
+      explain: "Luxury brands avoid .99 because it says “bargain”; restaurants removed the “$” and guests “spent a little more… perhaps because they thought less about money”." },
+    { type: "match", kind: "Vocabulary matching", q: "Match the words with their meanings.",
+      pairs: [["bargain", "something cheaper than usual"], ["mileage", "how far a car has travelled"], ["shortcut", "a quick rule instead of careful thinking"], ["luxury", "very expensive and high quality"], ["catalogue", "a magazine with things you can order"]] },
+    { type: "gap", kind: "Grammar discovery", section: "Vocabulary & grammar", bank: true,
+      q: "Science writers often use the <b>present perfect</b> for research in general and the <b>past simple</b> for one specific study. Complete with the correct form.",
+      text: "1. Researchers {{have tested}} (test) this idea many times.<br>2. In 2003, two professors {{worked}} (work) with a clothing company.<br>3. The dress {{sold}} (sell) best at $39.<br>4. Shops {{have used}} (use) this trick for more than a hundred years.<br>5. In 2012, economists {{studied}} (study) twenty million car sales.",
+      explain: "<b>Present perfect</b> (have/has + past participle): general results, no exact time, often with <i>many times, for, since</i>. <b>Past simple</b>: one finished study with a time — <i>in 2003, in 2012</i>." },
+    { kind: "Grammar discovery", section: "Vocabulary & grammar",
+      q: "Which sentence is correct?",
+      options: ["In 2012, economists have studied car prices.", "In 2012, economists studied car prices.", "Economists have studied car prices in 2012.", "Economists studied car prices many times since 2012."], answer: "B",
+      explain: "With a finished time (<i>in 2012</i>) we use the <b>past simple</b>. With <i>since</i> we need the present perfect: <i>have studied… since 2012</i>." },
+    { type: "order", kind: "Reorder the article", section: "Check your understanding", q: "Put the paragraph summaries in the order they appear.",
+      items: ["Prices ending in .99 are everywhere.", "A popular story about thieves and tills.", "The brain pays most attention to the first digit.", "A catalogue experiment with a dress.", "Used-car prices and round numbers.", "When round prices work better.", "A small experiment for the reader."] },
+    { type: "open", kind: "Paraphrasing", section: "Writing", q: "Explain the <b>left-digit effect</b> in your own words, as if to a 12-year-old. (30–50 words)",
+      minWords: 30, maxWords: 50,
+      model: "When we look at a price, our brain looks mostly at the first number. So 2.99 seems like “two” and 3.00 seems like “three”, even though the difference is only one cent. That is why shops love prices that end in .99.",
+      criteria: ["You explain that the brain focuses on the first number.", "You give an example with two prices.", "You don’t copy sentences from the text.", "30–50 words."] },
+    { type: "discuss", kind: "Discussion", section: "Talk about it", q: "Talk with a partner.",
+      items: ["Find three prices on your phone or in a shop near you. Do they end in 9, 5 or 0? What message does each price send?", "Is the .99 trick dishonest, or is it just clever marketing?", "If you opened a café, would you write prices with or without the currency sign? Why?"],
+      tips: "A quick follow-up task: students bring photos of real price tags and classify them as “bargain” or “premium” pricing." }
+  ]
+});

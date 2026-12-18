@@ -20,4 +20,8 @@ Catalog([
   "c1-geolocated-generation",
   "c2-lost-in-translation",
   "c2-rule-of-nobody",
+  "b1-ninety-nine",
+  "b2-attention-for-sale",
+  "b2-parasocial",
+  "c1-repeat-a-lie",
 ]);
