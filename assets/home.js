@@ -46,9 +46,9 @@ const heroArt = () => {
   <g clip-path="url(#wall)">${sheets}
    <g transform="rotate(-1.2 220 210)" filter="url(#sh)">
     <rect x="132" y="150" width="176" height="126" fill="#FBF9F3"/>
-    <text font-family="Caveat" font-weight="700" font-size="31" fill="#262521" letter-spacing="1.5">
-     <tspan x="148" y="190">ONE TEXT</tspan><tspan x="148" y="222">AT A TIME.</tspan></text>
-    <text x="290" y="264" text-anchor="end" font-family="Caveat" font-weight="700" font-size="17" fill="#262521">P&amp;W</text>
+    <text font-family="'Special Elite', monospace" font-size="25" fill="#262521"><tspan x="148" y="188">one text</tspan><tspan x="148" y="218">at a time.</tspan></text>
+    <path d="M148 230H262" stroke="#D9473F" stroke-width="2"/>
+    <text x="292" y="264" text-anchor="end" font-family="'Special Elite', monospace" font-size="13" fill="#262521">— P&amp;W</text>
    </g>
   </g>
   </svg>`;
