@@ -1,6 +1,6 @@
 /* Мой прогресс: уровни, история, сохранённое, словарик */
 {
-const { C, SECTIONS, LEVELS, esc, clay, nav, footer, cover, loadAll, get, meta, saveMeta, status, star, fmtDate } = PW;
+const { C, SECTIONS, LEVELS, esc, clay, ransom, nav, footer, cover, loadAll, get, meta, saveMeta, status, star, fmtDate } = PW;
 const app = document.getElementById("app");
 let all = [], confirmReset = false;
 
@@ -24,7 +24,7 @@ function render() {
   app.innerHTML = `${nav("progress")}
   <main class="wrap">
    <section style="padding:20px 0 10px">
-    <h1 style="margin:0;max-width:640px">${clay(["MY", "PROGRESS"], { size: 110, seed: 9, colors: [C.green, C.orange, C.blue, C.red, C.mustard], label: "My progress" })}</h1>
+    <h1 style="margin:0;max-width:640px">${ransom(["MY", "PROGRESS"], { size: 110, seed: 9, mix: true, label: "My progress" })}</h1>
     <div class="totals"><div><b>${completed.length}</b>readings completed</div><div><b>${tasks}</b>tasks done</div><div><b>${m.vocab.length}</b>words saved</div><div><b>${hist.length}</b>readings opened</div></div>
    </section>
    <div class="sh"><h2>By level</h2><p>a star for every finished reading</p></div>
