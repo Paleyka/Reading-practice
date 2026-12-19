@@ -10,9 +10,9 @@ Persistent checklist for the staged build. `[x]` = done and checked in the brows
 - [x] `assets/pte.css`
 
 ## Stage 2 — content (one module per step)
-- [ ] Module 1 — The Psychology of Everyday Decisions (B1)
-- [ ] Module 2 — The Hidden Cost of Convenience (B1+)
-- [ ] Module 3 — Financial Planning in an Unpredictable World (B1+/B2)
+- [x] Module 1 — The Psychology of Everyday Decisions (B1)
+- [x] Module 2 — The Hidden Cost of Convenience (B1+)
+- [x] Module 3 — Financial Planning in an Unpredictable World (B1+/B2)
 - [ ] Module 4 — Why Modern Cities Are Getting Hotter (B2)
 - [ ] Module 5 — The Science of Sleep and Productivity (B2)
 - [ ] Module 6 — The Attention Economy (B2/B2+)
