@@ -8,7 +8,7 @@ const root = path.join(__dirname, "..");
 global.window = undefined;
 const PTE = require(path.join(root, "assets/pte-base.js"));
 global.PTE = PTE;
-const files = ["art", "m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "method", "mocks"];
+const files = ["art", "m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "method", "mocks", "mocks2", "mocks3"];
 for (const f of files) { const p = path.join(root, "pte/data", f + ".js"); if (fs.existsSync(p)) require(p); }
 
 const errors = [], warns = [];

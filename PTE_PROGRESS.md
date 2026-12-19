@@ -21,12 +21,12 @@ Persistent checklist for the staged build. `[x]` = done and checked in the brows
 - [x] Illustrations (24 original SVG, 3 per module)
 
 ## Stage 3 — methodology and tests
-- [ ] Reading Academy lessons 5.1–5.7
-- [ ] 15 worked examples (3 per task type)
-- [ ] 3 full mock tests
-- [ ] 8 mini mock tests
+- [x] Reading Academy lessons 5.0–5.7
+- [x] 15 worked examples (3 per task type)
+- [x] 3 full mock tests
+- [x] 8 mini mock tests
 
 ## Stage 4 — quality
-- [ ] `tools/validate-pte.js` passes
-- [ ] `PTE_CONTENT_REPORT.md` generated
+- [x] `tools/validate-pte.js` passes
+- [x] `PTE_CONTENT_REPORT.md` generated
 - [ ] Browser test: desktop + mobile, light + dark, scoring checks
