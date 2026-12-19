@@ -241,7 +241,7 @@ window.PW = (() => {
     const L = (href, key, txt, extra = "") => `<a href="${href}"${active === key ? ' aria-current="page"' : ""}${extra}>${txt}</a>`;
     return `<header class="nav">
       <a class="logo" href="index.html" aria-label="Paper & Words, home">${ransom(["P&W"], { size: 54, anim: false, seed: 5 })}<span>Paper &amp; Words</span></a>
-      <nav class="links" aria-label="Main">${L("index.html", "home", "Home")}${L("library.html", "library", "Reading Library")}${L("index.html#levels", "levels", "Levels")}${L("progress.html", "progress", "My Progress")}${L("library.html#find", "search", "Search", ' class="srch"')}</nav>
+      <nav class="links" aria-label="Main">${L("index.html", "home", "Home")}${L("library.html", "library", "Reading Library")}${L("index.html#levels", "levels", "Levels")}${L("pte.html", "pte", "PTE Academic")}${L("progress.html", "progress", "My Progress")}${L("library.html#find", "search", "Search", ' class="srch"')}</nav>
     </header>`;
   }
   function footer() {
@@ -250,7 +250,7 @@ window.PW = (() => {
         <p class="strip s1">Playful on the outside.</p>
         <p class="strip s2">Serious about learning on the inside.</p>
       </div>
-      <nav aria-label="Footer"><a href="library.html#explorers">A1–A2 Explorers</a><a href="library.html#curious">B1–B2 Curious Minds</a><a href="library.html#thinkers">C1–C2 Deep Thinkers</a><a href="progress.html">My Progress</a></nav>
+      <nav aria-label="Footer"><a href="library.html#explorers">A1–A2 Explorers</a><a href="library.html#curious">B1–B2 Curious Minds</a><a href="library.html#thinkers">C1–C2 Deep Thinkers</a><a href="pte.html">PTE Academic</a><a href="progress.html">My Progress</a></nav>
       <p class="small">Progress, saved readings and your word bank are kept in this browser only.</p>
     </footer>`;
   }
