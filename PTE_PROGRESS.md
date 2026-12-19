@@ -17,8 +17,8 @@ Persistent checklist for the staged build. `[x]` = done and checked in the brows
 - [x] Module 5 — The Science of Sleep and Productivity (B2)
 - [x] Module 6 — The Attention Economy (B2/B2+)
 - [x] Module 7 — Artificial Intelligence and the Changing Labour Market (B2+/C1)
-- [ ] Module 8 — The Limits of Economic Growth (C1)
-- [ ] Illustrations (2–3 per module)
+- [x] Module 8 — The Limits of Economic Growth (C1)
+- [x] Illustrations (24 original SVG, 3 per module)
 
 ## Stage 3 — methodology and tests
 - [ ] Reading Academy lessons 5.1–5.7
