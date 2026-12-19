@@ -29,4 +29,4 @@ Persistent checklist for the staged build. `[x]` = done and checked in the brows
 ## Stage 4 — quality
 - [x] `tools/validate-pte.js` passes
 - [x] `PTE_CONTENT_REPORT.md` generated
-- [ ] Browser test: desktop + mobile, light + dark, scoring checks
+- [x] Browser test: 74 routes, 96 vocabulary sets, 15 walkthroughs, mock with timer, teacher tools, print, desktop + mobile, light + dark — no console errors
