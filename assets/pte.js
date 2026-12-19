@@ -150,7 +150,7 @@ X.hint = (item, ans) => {
 
 /* ================= item components ================= */
 const L = "ABCDEFGHIJ";
-const passageHTML = (text, lexis) => X.lexify(esc(text).replace(/\n\n/g, "</p><p>"), lexis);
+const passageHTML = (text, lexis) => X.lexify(esc(text).replace(/&lt;(\/?)b&gt;/g, "<$1b>").replace(/\n\n/g, "</p><p>"), lexis);
 
 X.renderItem = (item, host, o = {}) => {
   const mode = o.mode || "practice", lexis = (mode === "learn" || mode === "teacher") && S.cfg.ann ? o.lexis : null;

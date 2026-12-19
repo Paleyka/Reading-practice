@@ -1,1 +1,268 @@
-/* module 5: stage 2 */
+PTE.module({
+  id: "m5", n: 5, title: "The Science of Sleep and Productivity", level: "B2", topic: "Health & work", minutes: 6,
+  desc: "What happens to memory, attention and decision-making when we sleep too little — and why the culture of overwork may be costing more than it earns.",
+  img: [
+    { art: "m5a", cap: "Most adults need at least seven hours of sleep a night, yet around a third regularly get less.", at: 0 },
+    { art: "m5b", cap: "Working late into the night can feel productive, but performance quietly declines.", at: 3 },
+    { art: "m5c", cap: "During sleep, the brain helps transfer the day’s experiences into long-term memory.", at: 4 }
+  ],
+  article: [
+    "For many professionals, sleeping less is treated as a sign of dedication. Late-night emails, early meetings and weekend work are often admired, while a full night’s sleep can look almost lazy. Yet a large body of research suggests that this attitude has the relationship between rest and productivity exactly the wrong way round.",
+    "Health authorities in the United States recommend that adults aged 18 to 60 sleep at least seven hours a night. A 2016 report by the Centers for Disease Control and Prevention found that roughly a third of American adults regularly sleep less than that. Occasional short nights are part of normal life, but when insufficient sleep becomes a habit, its effects begin to accumulate.",
+    "One of the most revealing experiments on this topic was published in 2003 by Hans Van Dongen and his colleagues at the University of Pennsylvania. Healthy adults were allowed to sleep for four, six or eight hours a night for two weeks. Those limited to six hours or less showed declines in cognitive performance comparable to those seen after up to two nights without any sleep at all. Most striking of all, the participants were largely unaware of how impaired they had become: they reported feeling only slightly sleepy, even as their concentration and reaction times deteriorated. In other words, people who are short of sleep are poor judges of their own performance.",
+    "The consequences reach far beyond the individual. In 2016, the research organisation RAND Europe estimated that insufficient sleep costs the US economy up to 411 billion dollars a year, mainly through lost productivity, absence from work and higher mortality. Part of this loss comes from ‘presenteeism’: employees who are physically at work but too tired to function well. Mistakes, slower decisions and short tempers rarely appear in official statistics, yet they can damage teams and customers alike.",
+    "Why is sleep so important for the brain? Scientists are still discovering the answers, but several functions are well established. Sleep plays a central role in memory retention: during the night, the brain appears to strengthen and organise information gathered during the day, a process known as consolidation. Sleep also helps to regulate mood and appetite, and studies in animals suggest that it may help the brain clear away waste products that build up during waking hours. Our internal 24-hour clock, the circadian rhythm, controls when we feel alert and when we feel tired; its molecular mechanisms were recognised with the Nobel Prize in Physiology or Medicine in 2017.",
+    "Disruption to this clock is a particular problem for shift workers, frequent travellers and people who use bright screens late at night. Irregular sleep can leave the body confused about when it should be awake, and the long-term consequences may include a higher risk of health problems. Recovery is possible — an extra hour of sleep or a short nap can restore some alertness — but researchers warn that sleeping late at weekends does not fully make up for a week of short nights.",
+    "Some employers have begun to take the issue seriously, avoiding late-night messages, discouraging excessive overtime or simply encouraging staff to take their holidays. The message from the science is clear: protecting sleep is not a reward for hard work but one of its foundations."
+  ],
+  sources: [
+    { t: "CDC MMWR (2016): Prevalence of healthy sleep duration among adults — United States, 2014", u: "https://www.cdc.gov/mmwr/volumes/65/wr/mm6506a1.htm" },
+    { t: "Van Dongen et al. (2003). The cumulative cost of additional wakefulness. Sleep (PubMed)", u: "https://pubmed.ncbi.nlm.nih.gov/12683469/" },
+    { t: "RAND Europe (2016): Why sleep matters — the economic costs of insufficient sleep", u: "https://www.rand.org/pubs/research_reports/RR1791.html" },
+    { t: "RAND press release: Lack of sleep costing U.S. economy up to $411 billion a year", u: "https://www.rand.org/news/press/2016/11/30.html" },
+    { t: "NIH news release (2013): Brain may flush out toxins during sleep", u: "https://www.nih.gov/news-events/news-releases/brain-may-flush-out-toxins-during-sleep" },
+    { t: "Nobel Prize in Physiology or Medicine 2017 — press release", u: "https://www.nobelprize.org/prizes/medicine/2017/press-release/" }
+  ],
+  lexis: [
+    { w: "cognitive performance", pos: "noun phrase", cefr: "C1", ipa: "/ˌkɒɡnətɪv pəˈfɔːməns/", def: "how well the brain carries out tasks such as thinking, remembering and paying attention", ru: "когнитивные способности, умственная работоспособность", ex2: ["Lack of sleep reduces *cognitive performance*.", "Exercise may improve *cognitive performance* in older adults."], col: ["impair cognitive performance", "improve cognitive performance"], syn: ["mental performance"], fam: ["cognition", "cognitive", "cognitively"], err: "", reg: "formal" },
+    { w: "sleep deprivation", pos: "noun phrase", cefr: "C1", ipa: "/ˈsliːp ˌdeprɪveɪʃn/", def: "a condition of not having enough sleep", ru: "недосыпание, лишение сна", f: ["deprived of sleep", "without any sleep"], ex2: ["*Sleep deprivation* affects mood and memory.", "Doctors often suffer from *sleep deprivation*."], col: ["chronic sleep deprivation", "suffer from sleep deprivation"], syn: ["lack of sleep"], fam: ["deprive", "deprived"], err: "", reg: "formal" },
+    { w: "concentration", pos: "noun", cefr: "B2", ipa: "/ˌkɒnsnˈtreɪʃn/", def: "the ability to give all your attention to something", ru: "концентрация, сосредоточенность", ex2: ["Noise can break your *concentration*.", "Tiredness makes *concentration* difficult."], col: ["lose concentration", "improve concentration", "powers of concentration"], syn: ["focus", "attention"], fam: ["concentrate", "concentrated"], err: "<i>concentrate on</i> something, not <s>concentrate in</s>.", reg: "neutral" },
+    { w: "memory retention", pos: "noun phrase", cefr: "C1", ipa: "/ˈmeməri rɪˌtenʃn/", def: "the ability to keep information in your memory", ru: "сохранение информации в памяти", ex2: ["Sleep improves *memory retention* after learning.", "Testing yourself helps *memory retention*."], col: ["improve memory retention", "long-term memory retention"], syn: ["recall"], fam: ["retain", "retention"], err: "", reg: "formal" },
+    { w: "productivity", pos: "noun", cefr: "B2", ipa: "/ˌprɒdʌkˈtɪvəti/", def: "the amount of work produced compared with the time or effort used", ru: "производительность, продуктивность", ex2: ["Tired workers have lower *productivity*.", "The new software boosted *productivity*."], col: ["boost productivity", "lost productivity", "productivity gains"], syn: ["efficiency", "output"], fam: ["produce", "productive", "productively"], err: "", reg: "neutral" },
+    { w: "disruption", pos: "noun", cefr: "C1", ipa: "/dɪsˈrʌpʃn/", def: "a situation in which something is prevented from continuing normally", ru: "нарушение, сбой", ex2: ["Night shifts cause *disruption* to the body clock.", "The strike led to serious *disruption*."], col: ["cause disruption", "minimise disruption", "sleep disruption"], syn: ["interruption", "disturbance"], fam: ["disrupt", "disruptive"], err: "<i>disruption to</i> something.", reg: "formal" },
+    { w: "regulate", pos: "verb", cefr: "C1", ipa: "/ˈreɡjuleɪt/", def: "to control something so that it works correctly", ru: "регулировать", ex2: ["Sleep helps *regulate* appetite.", "Hormones *regulate* body temperature."], col: ["regulate mood", "regulate sleep", "tightly regulated"], syn: ["control", "manage"], fam: ["regulation", "regulatory"], err: "", reg: "formal" },
+    { w: "impairment", pos: "noun", cefr: "C1", ipa: "/ɪmˈpeəmənt/", def: "a state in which a part of the body or mind does not work as well as it should", ru: "нарушение, ухудшение (функции)", f: ["impaired"], ex2: ["Tiredness causes *impairment* similar to alcohol.", "Memory *impairment* increases with sleep loss."], col: ["cognitive impairment", "visual impairment"], syn: ["damage", "weakening"], fam: ["impair", "impaired"], err: "", reg: "formal" },
+    { w: "recovery", pos: "noun", cefr: "B2", ipa: "/rɪˈkʌvəri/", def: "the process of becoming healthy or normal again", ru: "восстановление", ex2: ["Sleep is essential for *recovery* after exercise.", "*Recovery* from jet lag can take several days."], col: ["make a recovery", "recovery time", "full recovery"], syn: ["restoration", "recuperation"], fam: ["recover"], err: "", reg: "neutral" },
+    { w: "long-term consequences", pos: "noun phrase", cefr: "C1", ipa: "/ˌlɒŋ tɜːm ˈkɒnsɪkwənsɪz/", def: "results that appear after a long period of time", ru: "долгосрочные последствия", ex2: ["Chronic stress can have *long-term consequences*.", "Scientists studied the *long-term consequences* of night work."], col: ["serious long-term consequences"], syn: ["lasting effects"], fam: ["consequence", "consequently"], err: "", reg: "formal" },
+    { w: "circadian rhythm", pos: "noun phrase", cefr: "C1", ipa: "/sɜːˌkeɪdiən ˈrɪðəm/", def: "the body’s natural 24-hour cycle of sleeping and waking", ru: "циркадный ритм", ex2: ["Light helps set our *circadian rhythm*.", "Jet lag disturbs the *circadian rhythm*."], col: ["disrupt the circadian rhythm"], syn: ["body clock"], fam: ["circadian"], err: "", reg: "formal" },
+    { w: "consolidation", pos: "noun", cefr: "C1", ipa: "/kənˌsɒlɪˈdeɪʃn/", def: "the process of making memories or information stronger and more permanent", ru: "консолидация (закрепление)", f: ["consolidate"], ex2: ["Memory *consolidation* happens partly during sleep.", "Revision helps the *consolidation* of new vocabulary."], col: ["memory consolidation"], syn: ["strengthening"], fam: ["consolidate"], err: "", reg: "formal" },
+    { w: "alertness", pos: "noun", cefr: "C1", ipa: "/əˈlɜːtnəs/", def: "the state of being awake and able to notice things quickly", ru: "бодрость, внимательность", f: ["alert"], ex2: ["Caffeine increases *alertness* for a few hours.", "Pilots’ *alertness* declined during the night flight."], col: ["increase alertness", "mental alertness"], syn: ["attentiveness", "wakefulness"], ant: ["drowsiness"], fam: ["alert", "alertly"], err: "", reg: "formal" },
+    { w: "fatigue", pos: "noun", cefr: "C1", ipa: "/fəˈtiːɡ/", def: "extreme tiredness", ru: "усталость, утомление", ex2: ["Driver *fatigue* causes many accidents.", "She was suffering from *fatigue* after weeks of overtime."], col: ["mental fatigue", "suffer from fatigue"], syn: ["exhaustion", "tiredness"], fam: ["fatigued"], err: "Pronounced /fəˈtiːɡ/, not ‘fa-ti-gue’.", reg: "formal" },
+    { w: "chronic", pos: "adjective", cefr: "C1", ipa: "/ˈkrɒnɪk/", def: "lasting for a long time or happening regularly", ru: "хронический", ex2: ["*Chronic* lack of sleep harms health.", "He has *chronic* back pain."], col: ["chronic illness", "chronic sleep loss", "chronic stress"], syn: ["persistent", "long-term"], ant: ["acute", "temporary"], fam: ["chronically"], err: "", reg: "formal" },
+    { w: "restore", pos: "verb", cefr: "B2", ipa: "/rɪˈstɔː(r)/", def: "to bring back to a previous good condition", ru: "восстанавливать", f: ["restores", "restored"], ex2: ["A short nap can *restore* alertness.", "The old building was carefully *restored*."], col: ["restore energy", "restore balance", "fully restore"], syn: ["renew", "bring back"], fam: ["restoration", "restorative"], err: "", reg: "neutral" },
+    { w: "presenteeism", pos: "noun", cefr: "C2", ipa: "/ˌprezənˈtiːɪzəm/", def: "being at work while ill or too tired to work well", ru: "презентеизм (присутствие на работе при неработоспособности)", ex2: ["*Presenteeism* may cost companies more than absence.", "Tired staff often show *presenteeism*."], col: ["reduce presenteeism"], syn: ["working while unwell"], ant: ["absenteeism"], fam: ["present", "absenteeism"], err: "", reg: "formal" },
+    { w: "irregular", pos: "adjective", cefr: "B2", ipa: "/ɪˈreɡjələ(r)/", def: "not happening at the same times every day", ru: "нерегулярный", ex2: ["*Irregular* working hours disturb sleep.", "He has an *irregular* sleep pattern."], col: ["irregular hours", "irregular schedule"], syn: ["unpredictable", "inconsistent"], ant: ["regular"], fam: ["irregularly", "irregularity"], err: "", reg: "neutral" },
+    { w: "insufficient", pos: "adjective", cefr: "C1", ipa: "/ˌɪnsəˈfɪʃnt/", def: "not enough for a particular purpose", ru: "недостаточный", ex2: ["*Insufficient* sleep weakens the immune system.", "The evidence was *insufficient* to reach a conclusion."], col: ["insufficient sleep", "insufficient evidence"], syn: ["inadequate", "not enough"], ant: ["sufficient", "adequate"], fam: ["sufficient", "sufficiently"], err: "", reg: "formal" },
+    { w: "be unaware of", pos: "expression", cefr: "B2", ipa: "/bi ˌʌnəˈweər əv/", def: "to not know about something", ru: "не осознавать, не знать о", f: ["unaware of", "largely unaware"], ex2: ["Many drivers *are unaware of* how tired they are.", "She *was unaware of* the risks."], col: ["largely unaware", "completely unaware"], syn: ["not realise"], ant: ["be aware of"], fam: ["aware", "awareness"], err: "<i>unaware of</i>, not <s>unaware about</s>.", reg: "neutral" },
+    { w: "make up for", pos: "phrasal verb", cefr: "B2", ipa: "/ˌmeɪk ˈʌp fə(r)/", def: "to replace something that has been lost or to compensate", ru: "компенсировать, восполнять", ex2: ["Sleeping late at weekends cannot fully *make up for* lost sleep.", "Hard work can *make up for* lack of talent."], col: ["make up for lost time", "make up for a shortfall"], syn: ["compensate for"], fam: ["make-up"], err: "", reg: "neutral" },
+    { w: "accumulate", pos: "verb", cefr: "C1", ipa: "/əˈkjuːmjəleɪt/", def: "to increase gradually over time", ru: "накапливаться", f: ["accumulates", "accumulated"], ex2: ["Sleep debt can *accumulate* over a week.", "Dust *accumulated* in the corners."], col: ["accumulate gradually", "accumulate debt"], syn: ["build up", "add up"], fam: ["accumulation", "cumulative"], err: "", reg: "formal" },
+    { w: "take a toll on", f: ["takes a toll on"], pos: "expression", cefr: "C1", ipa: "/ˌteɪk ə ˈtəʊl ɒn/", def: "to have a bad effect on something over time", ru: "сказываться (негативно), подрывать", ex2: ["Long hours *take a toll on* family life.", "Stress can *take a toll on* your health."], col: ["take a heavy toll on"], syn: ["harm", "damage"], fam: ["toll"], err: "", reg: "neutral" },
+    { w: "boost", pos: "verb / noun", cefr: "B2", ipa: "/buːst/", def: "to increase or improve something", ru: "повышать, усиливать; толчок", f: ["boosts", "boosted"], ex2: ["A short walk can *boost* your energy.", "The policy gave a *boost* to productivity."], col: ["boost productivity", "boost performance", "a major boost"], syn: ["increase", "raise"], ant: ["reduce"], fam: ["booster"], err: "", reg: "neutral" },
+    { w: "prolonged", pos: "adjective", cefr: "C1", ipa: "/prəˈlɒŋd/", def: "lasting for a long time", ru: "длительный, затяжной", ex2: ["*Prolonged* screen use can strain the eyes.", "The patient needed *prolonged* rest."], col: ["prolonged exposure", "prolonged period"], syn: ["extended", "lengthy"], ant: ["brief"], fam: ["prolong"], err: "", reg: "formal" },
+    { w: "detrimental", pos: "adjective", cefr: "C1", ipa: "/ˌdetrɪˈmentl/", def: "causing harm or damage", ru: "вредный, пагубный", ex2: ["Night work can be *detrimental* to health.", "The changes had a *detrimental* effect on morale."], col: ["detrimental to", "a detrimental effect"], syn: ["harmful", "damaging"], ant: ["beneficial"], fam: ["detriment"], err: "<i>detrimental to</i> something.", reg: "formal" },
+    { w: "function", pos: "verb / noun", cefr: "B2", ipa: "/ˈfʌŋkʃn/", def: "to work or operate; the purpose or job of something", ru: "функционировать; функция", f: ["functions", "functioning"], ex2: ["It is hard to *function* after a sleepless night.", "One *function* of sleep is to support memory."], col: ["function well", "brain function", "an important function"], syn: ["work", "operate"], fam: ["functional", "dysfunction"], err: "", reg: "neutral" },
+    { w: "shift work", pos: "noun phrase", cefr: "B2", ipa: "/ˈʃɪft wɜːk/", def: "a system of work in which people work at different times of day or night", ru: "сменная работа", f: ["shift workers"], ex2: ["*Shift work* is common in hospitals.", "Night *shift work* disrupts sleep."], col: ["night shift work", "do shift work"], syn: ["rota work"], fam: ["shift"], err: "", reg: "neutral" },
+    { w: "nap", pos: "noun / verb", cefr: "B1", ipa: "/næp/", def: "a short sleep during the day", ru: "короткий сон; вздремнуть", f: ["naps", "napping"], ex2: ["A 20-minute *nap* can improve alertness.", "He *naps* after lunch every day."], col: ["take a nap", "a short nap", "power nap"], syn: ["doze", "siesta"], fam: ["napping"], err: "<i>take / have a nap</i>, not <s>make a nap</s>.", reg: "informal" },
+    { w: "deteriorate", pos: "verb", cefr: "C1", ipa: "/dɪˈtɪəriəreɪt/", def: "to become worse", ru: "ухудшаться", f: ["deteriorated", "deteriorating"], ex2: ["Reaction times *deteriorate* after midnight.", "His health *deteriorated* quickly."], col: ["rapidly deteriorate", "deteriorating conditions"], syn: ["decline", "worsen"], ant: ["improve"], fam: ["deterioration"], err: "", reg: "formal" },
+    { w: "dedication", pos: "noun", cefr: "C1", ipa: "/ˌdedɪˈkeɪʃn/", def: "a lot of time and effort given to a task because you think it is important", ru: "преданность (делу), самоотдача", ex2: ["Her *dedication* to her patients is remarkable.", "Long hours are not the only sign of *dedication*."], col: ["show dedication", "dedication to"], syn: ["commitment", "devotion"], fam: ["dedicate", "dedicated"], err: "<i>dedication to</i> something.", reg: "neutral" },
+    { w: "in other words", pos: "linking expression", cefr: "B1", ipa: "/ɪn ˌʌðə ˈwɜːdz/", def: "used to say something again in a simpler or different way", ru: "другими словами", ex2: ["He slept four hours. *In other words*, he was exhausted.", "The test is optional — *in other words*, you don’t have to take it."], col: ["to put it in other words"], syn: ["that is to say", "put simply"], fam: ["word"], err: "", reg: "neutral" }
+  ],
+  pte: {
+    fib: [
+      { id: "m5-fib1", title: "The clock inside us", gt: ["grammar", "vocab", "prep", "form", "link"],
+        text: "Almost every living thing has an internal clock that follows a cycle of roughly 24 hours. In 2017, the Nobel Prize in Physiology or Medicine {{*was|were|has|had been}} awarded to Jeffrey Hall, Michael Rosbash and Michael Young for explaining how this clock works. Studying fruit flies, they {{*identified|identity|identical|identifying}} a gene that controls the daily rhythm and showed that the protein it produces builds up during the night and breaks down during the day. Because human cells use similar mechanisms, their discoveries help to explain why people who work at night or travel {{*across|along|through|over}} several time zones often feel unwell. A mismatch between our internal clock and our external environment can affect sleep, behaviour and {{*metabolism|metabolic|metabolise|metabolically}}. {{*Consequently|Conversely|Meanwhile|Otherwise}}, scientists are now investigating how timing meals and light exposure might support health.",
+        ex: ["The subject <i>the Nobel Prize</i> is singular and the event is finished: <b>was</b> awarded (past simple passive). <i>Were</i> is plural; <i>has</i> would need <i>been</i>; <i>had been</i> implies an earlier past.",
+          "A past-tense verb is needed after <i>they</i>: <b>identified</b>. <i>Identity</i> is a noun, <i>identical</i> an adjective.",
+          "We travel <b>across</b> time zones (from one side to the other). <i>Along</i> follows a line; <i>through</i> and <i>over</i> are less natural with time zones.",
+          "A noun completes the list <i>sleep, behaviour and …</i>: <b>metabolism</b>.",
+          "The research follows logically from the problem described: <b>Consequently</b>. <i>Conversely</i> introduces an opposite; <i>Meanwhile</i> shows simultaneous action; <i>Otherwise</i> means ‘if not’."],
+        pat: "Parallel structure: affect + noun, noun and noun.", add: "Poor sleep can affect mood, memory and appetite." },
+      { id: "m5-fib2", title: "The power of a short nap", gt: ["colloc", "form", "vocab", "prep", "grammar"],
+        text: "In 1995, NASA researchers studied pilots on long overnight flights. Some were allowed to {{*take|make|do|give}} a planned rest of about forty minutes in the cockpit while colleagues flew the plane; on average, they slept for around 26 minutes. Compared with pilots who did not rest, the nap group performed {{*significantly|significant|significance|signified}} better on tests of reaction time and showed higher alertness later in the flight. The study was small, but it {{*influenced|inflated|infiltrated|indicated to}} later discussions about rest in aviation. Sleep experts note that short naps are most useful when they are kept {{*under|below|beneath|less}} thirty minutes, because longer naps can leave people feeling groggy. Naps can boost alertness, but they cannot replace a full night of sleep, {{*which|that|what|where}} remains essential for long-term health.",
+        ex: ["<b>take a rest / take a nap</b>. We do not say <i>make/do/give a rest</i> in this sense.",
+          "An adverb modifies the comparative <i>better</i>: <b>significantly</b> better.",
+          "<b>influence</b> = have an effect on. <i>Inflated</i> = made bigger with air or exaggerated; <i>infiltrated</i> = entered secretly; <i>indicated to</i> is not a natural pattern.",
+          "<b>under thirty minutes</b> is the natural phrase for limits of time. <i>Below</i> is used for levels and temperatures; <i>beneath</i> is literary; <i>less</i> would need <i>than</i>.",
+          "A non-defining clause about ‘a full night of sleep’ needs <b>which</b>. <i>That</i> cannot follow a comma here."],
+        pat: "take a nap / a break / a rest.", add: "Try to take a short break every ninety minutes." },
+      { id: "m5-fib3", title: "Screens at bedtime", gt: ["vocab", "grammar", "colloc", "link", "prep"],
+        text: "It is often said that the blue light from phones and tablets keeps us awake at night. Light does play an important role in setting the body clock, and bright light in the evening can {{*delay|deny|defer to|deliver}} the release of melatonin, a hormone that makes us feel sleepy. However, more recent studies suggest that, for many people, the light from a screen has a smaller effect than the activity itself. Reading stressful news, answering work emails or watching an exciting series can keep the mind {{*active|actively|activity|activate}} long after the device is switched off. For this reason, sleep specialists usually recommend {{*setting|putting|making|doing}} a regular ‘wind-down’ time before bed. {{*Rather than|Instead|Apart from|Due to}} focusing only on screen settings, they encourage people to choose calming activities. The goal is to give the brain a clear signal that the day is coming {{*to|at|on|for}} an end.",
+        ex: ["<b>delay the release</b> = make it happen later. <i>Deny</i> = refuse; <i>defer to</i> = accept someone’s opinion; <i>deliver</i> = bring.",
+          "<b>keep + object + adjective</b>: keep the mind <b>active</b>.",
+          "<b>set a regular time</b> is the natural collocation. <i>Put/make/do a time</i> are not used this way.",
+          "<b>Rather than</b> + -ing compares alternatives. <i>Instead</i> would need <i>of</i>; <i>apart from</i> means ‘except for’ or ‘in addition to’; <i>due to</i> gives a cause.",
+          "Fixed expression: <b>come to an end</b>."],
+        pat: "rather than + -ing / bare infinitive.", add: "Rather than checking your phone, try reading a book." }
+    ],
+    mcm: [
+      { id: "m5-mcm1", title: "Later school start times", sk: ["comp", "inference", "paraphrase"],
+        text: "Teenagers are often accused of being lazy when they struggle to get up in the morning. Sleep scientists, however, point out that during adolescence the body clock naturally shifts later: many teenagers do not feel sleepy until late in the evening, and their bodies are still in a sleep phase when the alarm rings for an early school start.\n\nIn 2014, the American Academy of Pediatrics recommended that middle and high schools begin classes at 8:30 a.m. or later, so that students could get the eight to ten hours of sleep that adolescents typically need. At the time, a large proportion of American high schools started before 8 a.m. Supporters of later start times argue that better-rested students pay more attention in class, are less likely to be involved in car accidents and may experience fewer mood problems. Chronic early rising, they argue, takes a toll on both learning and well-being.\n\nChanging the timetable is not simple, though. Later starts can complicate bus schedules, after-school sports and parents’ working hours, and some families worry that teenagers will simply go to bed even later. The Academy itself acknowledged that later start times alone would not solve every problem related to adolescent sleep. Even so, in 2019 California became the first US state to pass a law requiring most public high schools to start no earlier than 8:30 a.m., with the rule taking effect in 2022.",
+        q: "Which of the following statements are supported by the passage?",
+        options: ["The body clock of teenagers tends to shift later in the day.", "The American Academy of Pediatrics recommended start times of 8:30 a.m. or later.", "Later start times have been proven to remove all sleep problems in teenagers.", "California passed a law requiring later start times for most public high schools.", "Most parents strongly oppose later school start times.", "Teenagers need less sleep than adults."],
+        answer: [0, 1, 3],
+        ex: ["Correct: ‘during adolescence the body clock naturally shifts later’.", "Correct: directly stated.", "Contradicted: the Academy said later starts ‘would not solve every problem’.", "Correct: ‘California became the first US state to pass a law…’.", "Overgeneralisation: ‘some families worry’, not most parents oppose.", "Reversed/unsupported: adolescents typically need eight to ten hours."],
+        ev: "during adolescence the body clock naturally shifts later" },
+      { id: "m5-mcm2", title: "Working through the night", sk: ["comp", "inference"],
+        text: "Millions of people work at night: nurses, factory workers, security guards, pilots and drivers keep essential services running while most of us are asleep. For these workers, the conflict between the job and the body clock can be difficult to manage. Even after years of night work, many people never fully adjust, partly because they return to a normal daytime schedule on their days off.\n\nResearch has linked prolonged night work to a range of health problems, including disturbed sleep, fatigue, digestive complaints and a higher risk of some chronic conditions, although the strength of the evidence varies. In 2007, the International Agency for Research on Cancer classified night-shift work that disrupts the body clock as ‘probably carcinogenic to humans’, a classification it confirmed after a further review in 2019. This does not mean that night work definitely causes cancer, but it indicates that the possibility is taken seriously.\n\nEmployers can reduce some of the risks. Recommendations include limiting the number of consecutive night shifts, rotating shifts forwards (from morning to afternoon to night) rather than backwards, providing bright lighting during night work and allowing enough recovery time between shifts. Workers themselves are advised to protect their daytime sleep with dark curtains and a quiet bedroom.",
+        q: "According to the passage, which measures can help reduce the risks of night work?",
+        options: ["Limiting how many night shifts are worked in a row", "Rotating shifts from morning to afternoon to night", "Banning all night work in hospitals", "Providing enough recovery time between shifts", "Asking workers to drink more coffee at night"],
+        answer: [0, 1, 3],
+        ex: ["Correct: ‘limiting the number of consecutive night shifts’.", "Correct: ‘rotating shifts forwards (from morning to afternoon to night)’.", "Unsupported: the passage describes night work as essential.", "Correct: ‘allowing enough recovery time between shifts’.", "Not mentioned in the passage."],
+        ev: "limiting the number of consecutive night shifts" }
+    ],
+    ro: [
+      { id: "m5-ro1", title: "Sleeping on it",
+        items: ["In 1924, the psychologists John Jenkins and Karl Dallenbach carried out a simple experiment on memory.",
+          "They asked two students to learn lists of nonsense syllables at different times of the day.",
+          "Sometimes the students then went to sleep, and sometimes they stayed awake and carried on with normal activities.",
+          "When tested later, the students remembered more after a period of sleep than after the same period awake.",
+          "This early finding encouraged later research into the role of sleep in memory."],
+        links: ["‘They’ refers to Jenkins and Dallenbach.", "‘then’ follows the learning described in the previous sentence.", "‘When tested later’ comes after the periods of sleep or wakefulness.", "‘This early finding’ refers to the result just described."] },
+      { id: "m5-ro2", title: "A night’s journey",
+        items: ["A night of sleep is not one continuous state but a series of cycles.",
+          "Each cycle usually begins with light sleep, from which a person can easily be woken.",
+          "This is followed by deep sleep, when breathing slows and the body repairs tissues.",
+          "The cycle ends with REM sleep, the stage most strongly associated with vivid dreams.",
+          "A complete cycle lasts roughly ninety minutes and repeats several times during the night."],
+        links: ["‘Each cycle’ develops the idea of ‘a series of cycles’.", "‘This is followed by’ continues the sequence after light sleep.", "‘The cycle ends with’ gives the final stage.", "‘A complete cycle’ summarises the stages just described."] },
+      { id: "m5-ro3", title: "A routine for better sleep",
+        items: ["Sleep experts often recommend building a consistent evening routine.",
+          "About an hour before bed, switch off work devices and dim the lights.",
+          "Then choose a calming activity, such as reading a printed book or taking a warm shower.",
+          "Finally, go to bed at roughly the same time every night, including at weekends."],
+        links: ["The first sentence introduces the routine; the next gives its first step.", "‘Then’ adds the next step.", "‘Finally’ introduces the last step."] }
+    ],
+    dd: [
+      { id: "m5-dd1", title: "The afternoon coffee", gt: ["vocab", "grammar", "prep", "form"],
+        text: "Caffeine blocks a chemical in the brain that builds up during the day and makes us feel {{tired}}. Its effects can last for several hours, so a coffee at four in the afternoon may still be {{affecting}} sleep at night. Sensitivity varies {{from}} person to person, which is why some people sleep {{soundly}} after an evening espresso.",
+        bank: ["tiring", "affected", "for", "sound"],
+        ex: ["People feel <b>tired</b> (-ed adjective = feeling).", "Present continuous after <i>may still be</i>: <b>affecting</b>.", "Fixed phrase: varies <b>from person to person</b>.", "An adverb modifies <i>sleep</i>: <b>soundly</b>."] },
+      { id: "m5-dd2", title: "Social jet lag", gt: ["vocab", "grammar", "colloc", "form"],
+        text: "Many people sleep much later at weekends than on working days. The German scientist Till Roenneberg called this shift ‘social jet lag’, because the body {{experiences}} something similar to flying across time zones every week. Researchers have {{linked}} large weekend shifts to poorer sleep and mood, suggesting that a more {{consistent}} schedule may be {{beneficial}}.",
+        bank: ["experience", "link", "consistency", "benefit"],
+        ex: ["Singular subject <i>the body</i>: <b>experiences</b>.", "Present perfect: have <b>linked</b>.", "An adjective before <i>schedule</i>: <b>consistent</b>.", "After <i>may be</i> we need an adjective: <b>beneficial</b>."] },
+      { id: "m5-dd3", title: "Microsleeps", gt: ["vocab", "grammar", "prep", "vocab"],
+        text: "A microsleep is a brief period, often lasting only a few seconds, during which the brain {{shuts}} down without the person realising it. For a driver travelling at high speed, even a short lapse can be {{fatal}}. Road safety organisations therefore advise drivers to stop {{for}} a break at least every two hours on long journeys and never to {{ignore}} signs of tiredness.",
+        bank: ["shutting", "fate", "to", "neglect"],
+        ex: ["Present simple after <i>the brain</i>: <b>shuts</b> down.", "After <i>can be</i> we need an adjective: <b>fatal</b> (deadly); <i>fate</i> is a noun.", "<b>stop for a break</b>; <i>stop to</i> would need a verb.", "<b>ignore signs</b> = pay no attention to them. <i>Neglect</i> means fail to care for (a duty, a child), which does not fit here."] }
+    ],
+    mcs: [
+      { id: "m5-mcs1", title: "Cleaning the brain", sk: ["comp", "paraphrase"],
+        text: "In 2013, researchers funded by the US National Institutes of Health published a study suggesting that sleep may help the brain to remove waste. Working with mice, they injected a dye into the fluid that surrounds the brain and tracked how quickly it moved. The fluid flowed much more rapidly when the mice were asleep than when they were awake, and a protein linked to Alzheimer’s disease was cleared faster during sleep. The researchers cautioned that more work was needed to understand whether the same process occurs in humans.",
+        q: "Which of the following best summarises the passage?",
+        options: ["A study in mice suggested that sleep helps clear waste from the brain, though human evidence was still needed.", "Scientists proved that sleep cures Alzheimer’s disease.", "Mice sleep more than humans because their brains produce more waste.", "Injecting dye into the brain improves sleep quality."], answer: 0,
+        ex: ["Correct: it includes the finding, the animal model and the researchers’ caution.", "Distorted: a protein was cleared faster; nothing about curing a disease.", "Unsupported comparison.", "Misreading: the dye was a measurement tool."], ev: "more work was needed to understand whether the same process occurs in humans" },
+      { id: "m5-mcs2", title: "Sleep debt", sk: ["inference"],
+        text: "Some scientists use the term ‘sleep debt’ to describe the difference between the sleep a person needs and the sleep they actually get. If someone needs eight hours but sleeps six every weeknight, they build up a debt of ten hours over five days. A long lie-in on Saturday may repay part of this debt and make the person feel better, but experiments suggest that one recovery night does not fully restore performance on demanding tasks. As with money, small daily shortfalls can have a detrimental effect when they accumulate.",
+        q: "What can be inferred from the passage?",
+        options: ["Regularly getting enough sleep is more effective than trying to catch up at weekends.", "A single long lie-in completely removes a week of sleep debt.", "People who need eight hours of sleep are unhealthy.", "Sleep debt only affects people who work at night."], answer: 0,
+        ex: ["Correct inference: because one recovery night does not fully restore performance, avoiding the debt is better.", "Contradicted by the passage.", "Unsupported: eight hours is presented as a normal need.", "Unsupported: shift work is not mentioned."], ev: "one recovery night does not fully restore performance" }
+    ]
+  },
+  vocab: {
+    wf: [
+      { s: "Lack of sleep can _____ your judgement.", base: "IMPAIRMENT", a: ["impair"], why: "Verb after <i>can</i>: impair." },
+      { s: "Tired drivers are less _____ to danger.", base: "ALERTNESS", a: ["alert"], why: "Adjective: alert." },
+      { s: "Remote work has improved _____ for some employees.", base: "PRODUCE", a: ["productivity"], why: "Noun: productivity." },
+      { s: "Students who _____ on one task learn faster.", base: "CONCENTRATION", a: ["concentrate"], why: "Verb: concentrate (on)." },
+      { s: "Night shifts can be _____ to long-term health.", base: "DETRIMENT", a: ["detrimental"], why: "Adjective + to: detrimental." },
+      { s: "Sleep is essential for the _____ of new memories.", base: "CONSOLIDATE", a: ["consolidation"], why: "Noun: consolidation." },
+      { s: "She felt completely _____ after a short nap.", base: "RESTORE", a: ["restored", "refreshed"], why: "Adjective (-ed): restored." },
+      { s: "The patient’s condition began to _____ during the night.", base: "DETERIORATION", a: ["deteriorate"], why: "Verb: deteriorate." },
+      { s: "Constant noise is very _____ to sleep.", base: "DISRUPT", a: ["disruptive"], why: "Adjective: disruptive." },
+      { s: "The evidence was _____ to draw firm conclusions.", base: "SUFFICIENT", a: ["insufficient"], why: "Negative adjective: insufficient." }
+    ],
+    nat: [
+      { s: "Sleep loss can seriously _____ cognitive performance.", o: ["impair", "injure", "wound", "hurt"], a: 0, why: "<i>impair performance / judgement</i>." },
+      { s: "Most adults need to _____ at least seven hours of sleep.", o: ["get", "make", "do", "take"], a: 0, why: "<i>get enough sleep</i>." },
+      { s: "A short walk can _____ your energy levels.", o: ["boost", "push", "lift up", "grow"], a: 0, why: "<i>boost energy</i>." },
+      { s: "Many workers _____ from chronic fatigue.", o: ["suffer", "endure from", "bear", "stand"], a: 0, why: "<i>suffer from</i>." },
+      { s: "Long hours can _____ a heavy toll on health.", o: ["take", "make", "give", "do"], a: 0, why: "<i>take a toll on</i>." },
+      { s: "It is hard to _____ concentration in a noisy office.", o: ["maintain", "hold up", "keep on", "stay"], a: 0, why: "<i>maintain concentration</i>." },
+      { s: "Experts recommend that you _____ a regular sleep schedule.", o: ["stick to", "glue to", "fix on", "follow up"], a: 0, why: "<i>stick to a schedule</i>." },
+      { s: "Sleeping late at weekends does not fully _____ up for lost sleep.", o: ["make", "do", "catch", "take"], a: 0, why: "<i>make up for</i>." }
+    ],
+    prep: [
+      { s: "Many people are unaware _____ their own tiredness.", a: ["of"], why: "unaware of." },
+      { s: "Night work can be detrimental _____ health.", a: ["to"], why: "detrimental to." },
+      { s: "It is hard to concentrate _____ complex tasks when tired.", a: ["on"], why: "concentrate on." },
+      { s: "Sleep plays a key role _____ memory.", a: ["in"], why: "play a role in." },
+      { s: "She is recovering _____ jet lag.", a: ["from"], why: "recover from." },
+      { s: "Drivers should stop _____ a break every two hours.", a: ["for"], why: "stop for a break." },
+      { s: "Lack of sleep is associated _____ poor mood.", a: ["with"], why: "be associated with." },
+      { s: "The study focused _____ shift workers.", a: ["on"], why: "focus on." }
+    ],
+    para: [
+      { s: "Sleeping less is treated as a sign of dedication.", o: ["Getting little sleep is seen as proof that someone is committed.", "Dedicated people sleep more.", "Sleep is a sign of laziness for doctors.", "People sleep less when they are signed up."], a: 0, why: "treated as a sign of = seen as proof of; dedication = commitment." },
+      { s: "When insufficient sleep becomes a habit, its effects begin to accumulate.", o: ["If people regularly sleep too little, the effects build up over time.", "Sleep habits never change.", "Insufficient sleep has no effects.", "Effects disappear when sleep becomes a habit."], a: 0, why: "accumulate = build up." },
+      { s: "The participants were largely unaware of how impaired they had become.", o: ["Most participants did not realise how much their abilities had declined.", "The participants knew exactly how tired they were.", "The participants were not impaired.", "Nobody took part in the study."], a: 0, why: "largely unaware = mostly did not realise." },
+      { s: "People who are short of sleep are poor judges of their own performance.", o: ["Tired people cannot accurately assess how well they are doing.", "Tired people are good at judging others.", "Sleep improves judgement in courts.", "People who sleep little perform better."], a: 0, why: "poor judges of = cannot accurately assess." },
+      { s: "Sleep plays a central role in memory retention.", o: ["Sleep is very important for keeping information in memory.", "Memory has no connection to sleep.", "Sleep removes memories.", "Retention only happens during the day."], a: 0, why: "central role = very important." },
+      { s: "Recovery is possible, but sleeping late at weekends does not fully make up for a week of short nights.", o: ["We can partly recover, but weekend lie-ins cannot completely replace lost weekday sleep.", "Weekend sleep fully replaces lost sleep.", "Recovery from sleep loss is impossible.", "Short nights are healthy."], a: 0, why: "does not fully make up for = cannot completely replace." },
+      { s: "Protecting sleep is not a reward for hard work but one of its foundations.", o: ["Good sleep is a basis for working hard, not a prize for it.", "Sleep is a reward for hard workers.", "Hard work should be rewarded with less sleep.", "Foundations need protection from sleep."], a: 0, why: "not X but Y = Y rather than X." },
+      { s: "Disruption to this clock is a particular problem for shift workers.", o: ["Shift workers are especially affected when their body clock is disturbed.", "Shift workers never have clock problems.", "Clocks are a problem at work.", "Only travellers have disrupted clocks."], a: 0, why: "particular problem for = especially affects." }
+    ],
+    conf: [
+      { s: "The exam results were very _____ for the teacher.", o: ["disappointing", "disappointed"], a: 0, why: "-ing = causing the feeling." },
+      { s: "After the night shift, she felt _____.", o: ["exhausting", "exhausted"], a: 1, why: "-ed = how someone feels." },
+      { s: "Poor sleep can _____ your mood.", o: ["affect", "effect"], a: 0, why: "Verb: affect." },
+      { s: "A short nap has a positive _____ on alertness.", o: ["affect", "effect"], a: 1, why: "Noun: effect." },
+      { s: "Please _____ that your alarm is set.", o: ["ensure", "assure"], a: 0, why: "ensure = make certain." },
+      { s: "The doctor _____ him that the condition was not serious.", o: ["ensured", "assured"], a: 1, why: "assure someone = tell them confidently." },
+      { s: "Drinking coffee at night can make it hard to fall _____.", o: ["asleep", "sleeping"], a: 0, why: "Fixed phrase: fall asleep." },
+      { s: "The new timetable proved very _____: students were more alert.", o: ["effective", "efficient"], a: 0, why: "effective = produces the desired result." }
+    ],
+    bad: [
+      { s: "He [made] a short nap after lunch.", fix: ["took", "had"], why: "take / have a nap." },
+      { s: "Most adults need to [do] at least seven hours of sleep.", fix: ["get"], why: "get enough sleep." },
+      { s: "Lack of sleep can [wound] your concentration.", fix: ["impair", "affect", "reduce"], why: "impair concentration." },
+      { s: "Long hours [give] a toll on family life.", fix: ["take"], why: "take a toll on." },
+      { s: "She is [suffering of] chronic fatigue.", fix: ["suffering from"], why: "suffer from." },
+      { s: "Sleep plays an important [part on] memory.", fix: ["part in", "role in"], why: "play a part / role in." },
+      { s: "Teenagers find it hard to [fall sleeping] before midnight.", fix: ["fall asleep", "get to sleep"], why: "fall asleep." },
+      { s: "The company wants to [rise] productivity.", fix: ["raise", "boost", "increase"], why: "raise / boost productivity." }
+    ],
+    gap: { title: "Rest is not a luxury",
+      text: "Regular {{sleep}} deprivation reduces cognitive {{performance}}, weakens {{concentration}} and harms memory {{retention}}. Because tired people are often {{unaware}} of their own impairment, they may keep working while their {{productivity}} falls. Sleep also helps to {{regulate}} mood, and a short {{nap}} can {{restore}} some alertness during the day.",
+      bank: ["circadian", "presenteeism", "dedication"],
+      ex: ["sleep deprivation.", "cognitive performance.", "weakens concentration.", "memory retention.", "unaware of.", "productivity falls.", "regulate mood.", "a short nap.", "restore alertness."] }
+  },
+  ext: {
+    mc: [
+      { q: "What attitude does the writer question in paragraph 1?", o: ["That sleeping less shows dedication", "That sleep is boring", "That emails are important", "That weekends should be longer"], a: 0, ev: 1, why: "The writer says this attitude has the relationship ‘the wrong way round’." },
+      { q: "How much sleep do US health authorities recommend for adults aged 18–60?", o: ["At least seven hours", "Exactly six hours", "At least ten hours", "Four to five hours"], a: 0, ev: 2, why: "Directly stated." },
+      { q: "In Van Dongen’s study, how did people sleeping six hours or less perform?", o: ["As badly as people after up to two nights without sleep", "Better than those sleeping eight hours", "Exactly as well as before", "Slightly better at night"], a: 0, ev: 3, why: "Declines comparable to up to two nights without sleep." },
+      { q: "What is ‘presenteeism’?", o: ["Being at work but too tired to function well", "Giving presents at work", "Working from home", "Taking a day off"], a: 0, ev: 4, why: "Defined in paragraph 4." },
+      { q: "What was recognised with the 2017 Nobel Prize?", o: ["The molecular mechanisms of the circadian rhythm", "The invention of sleeping pills", "The cost of insufficient sleep", "The discovery of dreams"], a: 0, ev: 5, why: "Paragraph 5." }
+    ],
+    tfng: [
+      { s: "About a third of American adults regularly sleep less than seven hours.", a: "T", ev: 2, why: "‘roughly a third’." },
+      { s: "The participants in the 2003 study knew exactly how impaired they were.", a: "F", ev: 3, why: "They were ‘largely unaware’." },
+      { s: "RAND Europe found that sleep loss costs the UK more than the US.", a: "NG", ev: 4, why: "Only the US figure is given in the article." },
+      { s: "Scientists fully understand every function of sleep.", a: "F", ev: 5, why: "‘Scientists are still discovering the answers.’" },
+      { s: "Sleeping late at weekends completely repairs the effects of short weeknights.", a: "F", ev: 6, why: "It ‘does not fully make up for’ them." }
+    ],
+    inf: [
+      { q: "Why is Van Dongen’s finding about self-assessment worrying?", o: ["Tired people may continue risky or important tasks because they feel fine.", "It shows that sleep is unnecessary.", "It proves that six hours is ideal.", "It means tests are unreliable."], a: 0, ev: 3, why: "They are ‘poor judges of their own performance’." },
+      { q: "Why might the true cost of poor sleep be higher than official figures?", o: ["Mistakes and slower decisions are rarely recorded.", "RAND exaggerated its estimate.", "People sleep more than they report.", "Absence is not counted."], a: 0, ev: 4, why: "They ‘rarely appear in official statistics’." },
+      { q: "What does paragraph 5 suggest about sleep and learning?", o: ["Sleep after studying may help people remember what they learned.", "Learning is impossible after sleep.", "Students should study all night.", "Dreams replace studying."], a: 0, ev: 5, why: "Sleep strengthens and organises information gathered during the day." },
+      { q: "Why are shift workers particularly affected?", o: ["Their schedules conflict with the body’s internal clock.", "They work fewer hours.", "They never use screens.", "They sleep too much."], a: 0, ev: 6, why: "Disruption to the clock." },
+      { q: "What is the writer’s final view?", o: ["Good sleep is a basis for productive work.", "Sleep should be a reward for working hard.", "Employers cannot influence sleep.", "Sleep research is unimportant."], a: 0, ev: 7, why: "Protecting sleep is ‘one of its foundations’." }
+    ],
+    vic: [
+      { q: "In paragraph 1, ‘dedication’ is closest to:", o: ["commitment", "laziness", "intelligence", "luck"], a: 0, ev: 1, why: "dedication = commitment." },
+      { q: "In paragraph 3, ‘deteriorated’ means:", o: ["became worse", "improved", "stayed the same", "disappeared"], a: 0, ev: 3, why: "deteriorate = get worse." },
+      { q: "In paragraph 4, ‘function well’ means:", o: ["work effectively", "have a party", "look healthy", "earn money"], a: 0, ev: 4, why: "function = work, operate." },
+      { q: "In paragraph 5, ‘regulate’ is closest to:", o: ["control", "destroy", "measure", "increase"], a: 0, ev: 5, why: "regulate = control." },
+      { q: "In paragraph 6, ‘make up for’ means:", o: ["compensate for", "invent", "apologise for", "decorate"], a: 0, ev: 6, why: "make up for = compensate." }
+    ],
+    head: { h: ["What sleep does for the brain", "Tired but unaware", "The price of tiredness", "Why sleep is overrated", "A body clock out of step"],
+      p: [{ para: 3, a: 1, why: "Paragraph 3: participants did not notice their impairment." }, { para: 4, a: 2, why: "Paragraph 4: economic costs." }, { para: 5, a: 0, why: "Paragraph 5: functions of sleep." }] },
+    para: [
+      { s: "Occasional short nights are part of normal life", model: "Sleeping badly now and then is normal." },
+      { s: "In other words, people who are short of sleep are poor judges of their own performance.", model: "Put simply, tired people cannot tell how badly they are doing." },
+      { s: "Some employers have begun to take the issue seriously", model: "A number of companies have started to treat sleep as an important matter." }
+    ],
+    crit: [
+      { q: "Should companies be responsible for their employees’ sleep? Why or why not? (60–120 words)", model: "Companies cannot control what employees do at home, but they are responsible for working conditions that affect sleep. Late-night emails, long overtime and unpredictable shifts make good sleep difficult, and the article shows that tired staff are less productive and make more mistakes. So it is in a company’s own interest to limit after-hours messages and plan shifts sensibly. Individuals remain responsible for their habits, but employers should not make healthy sleep harder.", crit: ["Clear position", "Uses evidence from the article", "Considers both sides"] },
+      { q: "The writer relies on studies from the United States. How far do you think the conclusions apply to your country? (60–120 words)", model: "The biological findings, such as the effects of sleep loss on attention and memory, probably apply everywhere, because human brains work in similar ways. However, the economic estimates depend on working culture, healthcare systems and the types of jobs in each country. In my country, long commutes and late dinners may reduce sleep even more than in the US, so the problem could be larger. Local research would be needed to estimate the exact costs.", crit: ["Distinguishes biological and cultural factors", "Gives an example", "Logical conclusion"] }
+    ],
+    sum: { q: "Summarise the article in 60–80 words.", min: 60, max: 80, model: "Although sleeping little is often seen as dedication, research shows the opposite. About a third of US adults sleep less than recommended, and a key study found that six hours a night for two weeks impaired performance as much as up to two nights without sleep, while people barely noticed. Sleep loss costs economies billions. Sleep supports memory and mood and depends on the body clock, so employers and individuals should protect it.", crit: ["Challenges the overwork attitude", "Includes the key study", "Mentions costs and functions", "60–80 words"] },
+    disc: ["How many hours do you usually sleep on weekdays?", "Is working late a sign of dedication where you work or study?", "What helps you fall asleep?", "Should schools start later?", "Would you take a nap at work if you could?"]
+  },
+  discuss: {
+    q: ["How does a bad night’s sleep affect your work or study?", "Why do some people boast about sleeping little?", "Should employers be allowed to contact staff late at night?", "What could your school or workplace do to support healthy sleep?", "Is it possible to train yourself to need less sleep?"],
+    deb: ["Workplaces should provide rooms for napping.", "Sending work emails after 8 p.m. should be banned.", "Schools should never start before 9 a.m."],
+    expr: ["sleep deprivation", "cognitive performance", "memory retention", "take a toll on", "make up for", "boost productivity", "be unaware of", "long-term consequences"]
+  }
+});
